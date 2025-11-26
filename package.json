@@ -1,0 +1,16 @@
+{
+  "name": "converted-project",
+  "version": "0.1.0",
+  "description": "Project converted and standardized by assistant",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "build": "echo \"No build step defined\"",
+    "docker-build": "docker build -t project-image .",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6"
+  }
+}

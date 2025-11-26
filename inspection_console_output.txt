@@ -1,0 +1,16 @@
+
+SUMMARY OF AUTOMATIC INSPECTION
+- Archive path: /mnt/data/tich-h-p-h-th-ng-ban-hang-tr-c-tuy-n-v-i-h-th-ng-qu-n-ly-kho-hao.zip
+- Extracted to: /mnt/data/extracted_project
+- Total files found: 47
+- File extensions summary (top 20): {'.js': 33, '.csv': 5, '.log': 4, '.json': 3, '.gitignore': 1, '.md': 1}
+- Entry-point candidates found: ['tich-h-p-h-th-ng-ban-hang-tr-c-tuy-n-v-i-h-th-ng-qu-n-ly-kho-hao/package.json'] 
+- Python entry tried: None
+- README found: No README found
+
+ACTIONS TAKEN
+- Extracted archive and listed files.
+- Attempted to run a Python entrypoint (if detected); see console output below.
+
+
+No Python entrypoint detected. Will not attempt to run unknown binaries.
